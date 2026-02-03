@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Regiões & Clientes | Transguerreiro de Fé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <img src="imagens/logo3.png" alt="Transguerreiro de Fé">
+      </div>
+
+      <nav>
+        <a href="index.html">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="regioes.html">Regiões</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h2>Regiões Atendidas</h2>
+    <p>Atuação em todo o território nacional com eficiência e segurança.</p>
+  </div>
+</section>
+
+<!-- REGIÕES -->
+<section class="section">
+  <div class="container">
+
+    <div class="regioes-grid">
+
+      <div class="regioes-texto">
+        <h3>Onde Atuamos</h3>
+        <p>
+          A Transguerreiro de Fé atende todas as regiões do Brasil,
+          realizando coletas e entregas nos principais centros urbanos,
+          polos industriais e regiões estratégicas.
+        </p>
+
+        <p>
+          Nossa operação é planejada para garantir agilidade,
+          segurança e cumprimento dos prazos em cada etapa do transporte.
+        </p>
+      </div>
+
+      <div class="regioes-imagem">
+        <!-- imagem/ mapa -->
+        <img src="imagens/mapa-brasil.jpg" alt="Mapa do Brasil">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="section gray">
+  <div class="container">
+
+    <h2>Nossos Clientes</h2>
+    <p>Empresas que confiam em nossos serviços.</p>
+
+    <div class="clientes-grid">
+
+      <div class="cliente">
+        <img src="imagens/cliente-1.png" alt="Cliente 1">
+      </div>
+
+      <div class="cliente">
+        <img src="imagens/cliente-2.png" alt="Cliente 2">
+      </div>
+
+      <div class="cliente">
+        <img src="imagens/cliente-3.png" alt="Cliente 3">
+      </div>
+
+      <div class="cliente">
+        <img src="imagens/cliente-4.png" alt="Cliente 4">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Transguerreiro de Fé Transportes e Logística Ltda</p>
+</footer>
+
+</body>
+</html>
+<style>
+    /* REGIÕES */
+.regioes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.regioes-texto h3 {
+  margin-bottom: 15px;
+}
+
+.regioes-texto p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.regioes-imagem img {
+  width: 100%;
+  max-width: 450px;
+  display: block;
+  margin: auto;
+}
+
+/* CLIENTES */
+.clientes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+  align-items: center;
+}
+
+.cliente {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.cliente img {
+  max-width: 100%;
+  max-height: 80px;
+  object-fit: contain;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .regioes-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .clientes-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+</style>

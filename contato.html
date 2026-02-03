@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contato | Transguerreiro de Fé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <img src="imagens/logo3.png" alt="Transguerreiro de Fé">
+      </div>
+
+      <nav>
+        <a href="index.html">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="regioes.html">Regiões</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h2>Contato</h2>
+    <p>Entre em contato conosco e solicite uma solução logística sob medida.</p>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section">
+  <div class="container">
+
+    <div class="contato-grid">
+
+      <!-- INFORMAÇÕES -->
+      <div class="contato-info">
+        <h3>Informações de Atendimento</h3>
+
+        <p><strong>Horário de Funcionamento:</strong><br>
+          Segunda a sexta-feira, das 08:00 às 18:00
+        </p>
+
+        <p><strong>Email:</strong><br>
+          <a href="mailto:trasnguerreirosdefe@gmail.com">
+            trasnguerreirosdefe@gmail.com
+          </a>
+        </p>
+
+        <p><strong>Endereço:</strong><br>
+          Rua Bentópolis, 54 – Parque Novo Mundo<br>
+          São Paulo – SP, 02181-080
+        </p>
+      </div>
+
+      <!-- MAPA / IMAGEM -->
+     <div class="contato-mapa">
+  <iframe
+    src="https://www.google.com/maps?q=Rua%20Bentópolis,%2054%20-%20Parque%20Novo%20Mundo,%20São%20Paulo%20-%20SP&output=embed"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+  <a
+    class="btn-mapa"
+    href="https://www.google.com/maps/dir/?api=1&destination=Rua+Bentópolis,+54+-+Parque+Novo+Mundo,+São+Paulo+-+SP"
+    target="_blank">
+    Como chegar
+  </a>
+</div>
+
+
+  </div>
+</section>
+
+<!-- CONTATOS WHATSAPP -->
+<section class="section gray">
+  <div class="container">
+
+    <h2>Fale Conosco pelo WhatsApp</h2>
+    <p>Escolha o setor responsável para um atendimento mais rápido.</p>
+
+    <div class="contatos-grid">
+
+      <a class="contato-card"
+         href="https://wa.me/5511960734547"
+         target="_blank">
+        <h3>Administrador</h3>
+        <p>(11) 96073-4547</p>
+      </a>
+
+      <a class="contato-card"
+         href="https://wa.me/5511937215832"
+         target="_blank">
+        <h3>Comercial</h3>
+        <p>(11) 93721-5832</p>
+      </a>
+
+      <a class="contato-card"
+         href="https://wa.me/5511912209052"
+         target="_blank">
+        <h3>Operacional</h3>
+        <p>(11) 91220-9052</p>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Transguerreiro de Fé Transportes e Logística Ltda</p>
+</footer>
+
+</body>
+</html>
+
+<style>
+    /* CONTATO */
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.contato-info h3 {
+  margin-bottom: 15px;
+}
+
+.contato-info p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.contato-info a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* MAPA */
+.contato-mapa img {
+  width: 100%;
+  max-width: 450px;
+  display: block;
+  margin: auto;
+  border-radius: 8px;
+}
+
+/* CARDS WHATSAPP */
+.contatos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.contato-card {
+  background: #000;
+  color: #fff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contato-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.contato-card p {
+  color: #ddd;
+  font-size: 15px;
+}
+
+
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .contato-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .contatos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
